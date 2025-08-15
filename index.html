@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<!-- Declaración del tipo de documento, indica que usamos HTML5 -->
+
+<html lang="en">
+<!-- Inicio del documento HTML, configurado para idioma inglés -->
+
+<head>
+    <!-- Información de configuración y recursos de la página -->
+    <meta charset="UTF-8">
+    <!-- Soporte para caracteres especiales y acentos -->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <!-- Optimiza la compatibilidad con Internet Explorer -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Ajuste responsivo para que se vea bien en móviles -->
+    <title>Responsive Personal Portfolio Website Design | Codehal</title>
+    <!-- Título que aparece en la pestaña del navegador -->
+
+    <!-- Importación de íconos de la librería Boxicons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+    <!-- Enlace a mi archivo CSS personalizado -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- ======= Encabezado / Menú de navegación ======= -->
+    <header class="header">
+        <a href="#" class="logo">Portfolio</a>
+        <!-- Logo o nombre personal -->
+
+        <i class='bx bx-menu' id="menu-icon"></i>
+        <!-- Ícono para abrir/cerrar menú en versión móvil -->
+
+        <nav class="navbar">
+            <!-- Menú de navegación principal -->
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- ======= Sección de inicio ======= -->
+    <section class="home" id="home">
+        <div class="home-content">
+            <h3>Hello, I'm </h3>
+            <h1>Jaslois Heigghen</h1>
+            <h3>And, I'm a <span class="multiple-text"></span></h3>
+               <p>
+        I am a <strong>junior developer</strong> with a clear goal: to become a <strong>backend specialist</strong> in the near future. 
+        I have a solid foundation in <strong>backend development</strong> using languages such as 
+        <strong>Python</strong>, <strong>Java</strong>, and <strong>SQL</strong> for database management and server-side logic.
+    </p>
+    <p>
+        In addition to my backend skills, I also have experience with <strong>frontend technologies</strong> like 
+        <strong>HTML</strong>, <strong>CSS</strong>, and <strong>JavaScript</strong>, allowing me to understand the full development process 
+        from the user interface to the server.  
+        My learning journey is focused on mastering frameworks, optimizing performance, and building scalable solutions.
+    </p>
+    <p>
+        With a passion for continuous growth and problem-solving, I aim to contribute to impactful projects that require 
+        both technical expertise and creative thinking.
+    </p>
+
+            <!-- Redes sociales -->
+            <div class="social-media">
+                <a href="#"><i class='bx bxl-facebook'></i></a>
+                <a href="#"><i class='bx bxl-instagram-alt'></i></a>
+                <a href="#"><i class='bx bxl-instagram-alt'></i></a>
+                <a href="#"><i class='bx bxl-twitter'></i></a>
+            </div>
+
+            <!-- Botón de descarga de CV -->
+            <a href="#" class="btn">Download CV</a>
+        </div>
+
+        <!-- Imagen de portada -->
+        <div class="imagen img">
+            <img src="images/ChatGPT Image 15 ago 2025, 03_47_27 p.m..png" alt="Foto-Editada" class="Edit-foto">
+        </div>
+    </section>
+
+    <!-- ======= Sección "Acerca de" ======= -->
+    <section class="about" id="about">
+        <div class="about-img">
+            <img src="images/imagen.jpg" alt="Foto" class="Mi-foto">
+        </div>
+
+        <div class="about-content">
+            <h2 class="heading">About <span>Me</span></h2>
+            <h3>Fronted Developer!</h3>
+            <p>
+        I am a <strong>junior frontend developer</strong> with a growth-oriented mindset. 
+        I currently have basic knowledge of <strong>JavaScript</strong>, <strong>Python</strong>, <strong>Java</strong>, 
+        <strong>HTML</strong>, and <strong>SQL</strong>, and I work hard every day to improve my skills.
+    </p>
+    <p>
+        I am also a <strong>content creator on YouTube</strong>, where I share practical tips and motivational advice 
+        for people who want to take their first steps into the programming world.  
+        My goal is to help others overcome the initial fear and discover their true potential in technology.
+    </p>
+            <a href="#" class="btn">Read More</a>
+        </div>
+    </section>
+
+    <!-- ======= Sección de servicios ======= -->
+    <section class="servicves" id="services">
+        <h2 class="heading">Our <span>Services</span></h2>
+
+        <div class="services-container">
+            <!-- Servicio 1 -->
+            <div class="services-box">
+                <i class='bx bx-code-alt'></i>
+                <h3>Web Development</h3>
+                <p>Lorem ipsum dolor sit...</p>
+                <a href="#" class="btn">Read More</a>
+            </div>
+
+            <!-- Servicio 2 -->
+            <div class="services-box">
+                <i class='bx bxs-paint'></i>
+                <h3>Graphic Design</h3>
+                <p>Lorem ipsum dolor sit...</p>
+                <a href="#" class="btn">Read More</a>
+            </div>
+
+            <!-- Servicio 3 -->
+            <div class="services-box">
+                <i class='bx bx-bar-chart-alt'></i>
+                <h3>Digital Marketing</h3>
+                <p>Lorem ipsum dolor sit...</p>
+                <a href="#" class="btn">Read More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======= Sección de portafolio ======= -->
+    <section class="portfolio" id="portfolio">
+        <h2 class="heading">Latest <span>Project</span></h2>
+
+        <div class="portfolio-container">
+            <!-- Cada bloque representa un proyecto -->
+            <div class="portfolio-box">
+                <img src="images/portfolio1.jpg" alt="">
+                <div class="portfolio-layer">
+                    <h4>Web Design</h4>
+                    <p>Lorem ipsum dolor...</p>
+                    <a href="#"><i class='bx bx-link-external'></i></a>
+                </div>
+            </div>
+            <!-- Repetición de estructura para cada proyecto -->
+            <div class="portfolio-box">
+                <img src="images/portfolio2.jpg" alt="">
+                <div class="portfolio-layer">
+                    <h4>Web Design</h4>
+                    <p>Lorem ipsum dolor...</p>
+                    <a href="#"><i class='bx bx-link-external'></i></a>
+                </div>
+            </div>
+
+            <!-- Puedes agregar más proyectos siguiendo el mismo patrón -->
+            <div class="portfolio-box">
+                <img src="images/portfolio3.jpg" alt="">
+                <div class="portfolio-layer">
+                    <h4>Web Design</h4>
+                    <p>Lorem ipsum dolor...</p>
+                    <a href="#"><i class='bx bx-link-external'></i></a>
+                </div>
+            </div>
+
+            <div class="portfolio-box">
+                <img src="images/portfolio4.jpg" alt="">
+                <div class="portfolio-layer">
+                    <h4>Web Design</h4>
+                    <p>Lorem ipsum dolor...</p>
+                    <a href="#"><i class='bx bx-link-external'></i></a>
+                </div>
+            </div>
+
+            <div class="portfolio-box">
+                <img src="images/portfolio5.jpg" alt="">
+                <div class="portfolio-layer">
+                    <h4>Web Design</h4>
+                    <p>Lorem ipsum dolor...</p>
+                    <a href="#"><i class='bx bx-link-external'></i></a>
+                </div>
+            </div>
+
+            <div class="portfolio-box">
+                <img src="images/portfolio6.jpg" alt="">
+                <div class="portfolio-layer">
+                    <h4>Web Design</h4>
+                    <p>Lorem ipsum dolor...</p>
+                    <a href="#"><i class='bx bx-link-external'></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======= Sección de contacto ======= -->
+    <section class="contact" id="contact">
+        <h2 class="heading">Contact <span>Me!</span></h2>
+
+        <form action="#">
+            <div class="input-box">
+                <!-- Campos de datos personales -->
+                <input type="text" placeholder="Full Name">
+                <input type="email" placeholder="Email Address">
+            </div>
+            <div class="input-box">
+                <input type="number" placeholder="Mobile Number">
+                <input type="text" placeholder="Email Subject">
+            </div>
+            <!-- Área de mensaje -->
+            <textarea cols="30" rows="10" placeholder="Your Message"></textarea>
+            <input type="submit" value="Send Message" class="btn">
+        </form>
+    </section>
+
+    <!-- ======= Pie de página ======= -->
+    <footer class="footer">
+        <div class="footer-text">
+            <p>Copyright &copy; 2025 by Codehal | All Rights Reserved.</p>
+        </div>
+
+        <!-- Botón para volver arriba -->
+        <div class="footer-iconTop">
+            <a href="#home"><i class='bx bx-up-arrow-alt'></i></a>
+        </div>
+    </footer>
+
+    <!-- ======= Scripts para animaciones y funciones ======= -->
+    <!-- Librería Scroll Reveal (efectos al hacer scroll) -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+    <!-- Librería Typed.js (efecto máquina de escribir) -->
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+    <!-- Script personalizado -->
+    <script src="js/script.js"></script>
+</body>
+</html>
+
